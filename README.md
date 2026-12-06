@@ -1,6 +1,6 @@
-# 🌸 3D Botanical Flowers (From My Instagram Reels!)
+# 3D Botanical Flowers 🌼 (From My Instagram Reels video!)
 
-Hey! If you came here from my Instagram (**[@ahnaf.one1](https://www.instagram.com/toha.did)**), welcome! 🤍
+Hey! If you came here from my Instagram (**[@abul_khair_77] (https://www.instagram.com/abul_khair_77?)**), welcome! 🤍
 
 Even if you have **never written a single line of code in your life**, you can run this on your own laptop in 2 minutes. Just follow the 3 easy steps below!
 
